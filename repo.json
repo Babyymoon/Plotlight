@@ -13,9 +13,9 @@
       "lottery",
       "plots"
     ],
-    "RepoUrl": "https://github.com/Babyymoon/Plotlight-Releases",
-    "DownloadLinkInstall": "https://github.com/Babyymoon/Plotlight-Releases/releases/download/v0.1.18/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Babyymoon/Plotlight-Releases/releases/download/v0.1.18/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Babyymoon/Plotlight-Releases/main/images/icon.png"
+    "RepoUrl": "https://github.com/Babyymoon/Plotlight",
+    "DownloadLinkInstall": "https://github.com/Babyymoon/Plotlight/releases/download/v0.1.18/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Babyymoon/Plotlight/releases/download/v0.1.18/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Babyymoon/Plotlight/main/images/icon.png"
   }
 ]
