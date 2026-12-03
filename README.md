@@ -7,7 +7,7 @@
 Copy this repository URL:
 
 ```text
-https://raw.githubusercontent.com/Babyymoon/Plotlight-Releases/main/repo.json
+https://raw.githubusercontent.com/Babyymoon/Plotlight/refs/heads/main/repo.json
 ```
 
 1. In FFXIV, type `/xlsettings` to open Dalamud Settings.
